@@ -1,0 +1,1 @@
+http://stats.stackexchange.com/questions/108995/interpreting-residual-and-null-deviance-in-glm-r
