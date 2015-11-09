@@ -1,0 +1,1 @@
+http://stats.stackexchange.com/questions/59879/logistic-model-what-is-more-important-anova-chi-sq-test-or-significance-of-coe
