@@ -1,0 +1,1 @@
+http://stackoverflow.com/questions/12146914/what-is-the-difference-between-linear-regression-and-logistic-regression
